@@ -1,0 +1,121 @@
+.MuiFormControl-root {
+  margin: 4px 0 !important;
+}
+
+.MuiInputBase-root {
+  font-size: 0.8rem !important;
+  height: 36px !important;
+}
+
+.MuiInputLabel-root {
+  font-size: 0.8rem !important;
+  top: -6px !important;
+}
+
+.MuiMenuItem-root {
+  font-size: 0.8rem !important;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+.page-item {
+  margin: 0 5px;
+}
+
+.page-link {
+  padding: 5px 10px;
+  border: 1px solid #f22c50;
+  border-radius: 4px;
+  color: #f22c50;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.page-link:hover {
+  background-color: #f22c50;
+  color: white;
+}
+
+.active .page-link {
+  background-color: #f22c50;
+  color: white;
+}
+
+.indication-content {
+  max-height: none;
+  overflow-y: visible;
+  padding-right: 8px;
+}
+
+.indication-list {
+  margin: 0 0 8px 16px;
+  padding-left: 0;
+}
+
+.contraindication-list {
+  margin: 0 0 4px 16px;
+  padding-left: 0;
+  max-height: 46px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #f22c50 #f5f5f5;
+}
+
+.contraindication-list li {
+  white-space: normal;
+  word-break: break-word;
+}
+
+.contraindication-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.contraindication-list::-webkit-scrollbar-track {
+  background: #f5f5f5;
+  border-radius: 3px;
+}
+
+.contraindication-list::-webkit-scrollbar-thumb {
+  background: #f22c50;
+  border-radius: 3px;
+}
+
+.contraindication-list::-webkit-scrollbar-thumb:hover {
+  background: #d81b60;
+}
+
+.med-details {
+  background: linear-gradient(180deg, #f5f5f5 0%, #ffffff 100%);
+  padding: 8px;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.med-detail-card {
+  height: 70px;
+  overflow-y: auto;
+}
+
+.med-detail-card::-webkit-scrollbar {
+  width: 6px;
+}
+
+.med-detail-card::-webkit-scrollbar-track {
+  background: #f5f5f5;
+  border-radius: 3px;
+}
+
+.med-detail-card::-webkit-scrollbar-thumb {
+  background: #f22c50;
+  border-radius: 3px;
+}
+
+.med-detail-card::-webkit-scrollbar-thumb:hover {
+  background: #d81b60;
+}
